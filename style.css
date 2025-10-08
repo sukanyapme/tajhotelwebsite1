@@ -1,0 +1,134 @@
+
+    * {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      padding: 1em;
+      background-color: #f9f9f9;
+    }
+
+    .logo {
+      height: 30px;
+      /* width:30px; */
+    }
+
+    header {
+      padding: 0.7em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color:black;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+    }
+
+    a {
+      text-decoration: none;
+      color:white;
+      font-size: 1em; 
+    }
+
+    a:hover {
+      color: red;
+    }
+
+    li {
+      list-style: none;
+    }
+
+    .dropdown {
+      position: relative;
+      margin-left: 20px;
+    }
+
+    .fcmenu {
+      border: none;
+      background: white;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 30px;
+      right:0px;
+      background: white;
+      border: 1px solid #ccc;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+      /* add padding etc */
+      padding: 0.5em 0;
+      min-width: 150px;
+      z-index: 1000;
+    }
+
+    .fcmenu::after {
+      content: " ▼";
+      font-size: 0.8em;
+    }
+
+    .dropdown:hover .fcmenu::after {
+      content: " ▲";
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 0.5em 1em;
+      color: black;
+
+    }
+
+    .dropdown-content a:hover {
+      background: antiquewhite;
+    }
+
+    main {
+      margin-top: 1em;
+    }
+
+    .restaurant-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 1em;
+    }
+
+    .restaurant-card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .restaurant-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .restaurant-card .content {
+      padding: 1em;
+      flex-grow: 1;
+    }
+
+    .restaurant-card p {
+      margin-bottom: 0.5em;
+      line-height: 1.4;
+    }
+
+    .restaurant-card p:last-child {
+      margin-bottom: 0; 
+    }
